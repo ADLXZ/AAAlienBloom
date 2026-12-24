@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.exe
+*.log
+*.db*
+*.sqlite3*
+.env
+OrbitPlaylist/
+WebView2/
