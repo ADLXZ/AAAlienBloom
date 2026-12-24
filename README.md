@@ -3,7 +3,7 @@
   <img src="Bloom/pink.png" width="32" alt="Pink flower">
 </p>
 
-<h1 align="center">Orbit Bloom</h1>
+<h1 align="center">AAAlienBloom</h1>
 
 <p align="center">
   <strong><a href="https://github.com/ADLXZ/AAAlienOrbit">AAAlienOrbit</a> 桌面播放器的可选翻译补充包</strong><br>
